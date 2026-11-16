@@ -1,0 +1,105 @@
+{
+  "snapshotId": "ce-1850",
+  "events": [
+    {
+      "id": "taiping",
+      "civilizationId": "qing",
+      "date": {
+        "start": 1850,
+        "end": 1864,
+        "approximate": false
+      },
+      "title": {
+        "zh": "太平天国运动",
+        "en": "The Taiping movement"
+      },
+      "summary": {
+        "zh": "大规模内战深刻影响清代社会与地方治理。",
+        "en": "A major civil war profoundly affected Qing society and regional government."
+      },
+      "sourceIds": [
+        "event-taiping"
+      ]
+    },
+    {
+      "id": "great-exhibition",
+      "civilizationId": "britain",
+      "date": {
+        "start": 1851,
+        "end": 1851,
+        "approximate": false
+      },
+      "title": {
+        "zh": "伦敦万国工业博览会",
+        "en": "The Great Exhibition in London"
+      },
+      "summary": {
+        "zh": "展览集中呈现工业技术、商品与帝国时代的交流。",
+        "en": "The exhibition brought together industrial technologies, goods, and imperial-era exchanges."
+      },
+      "sourceIds": [
+        "event-great-exhibition"
+      ]
+    },
+    {
+      "id": "emancipation",
+      "civilizationId": "usa",
+      "date": {
+        "start": 1863,
+        "end": 1863,
+        "approximate": false
+      },
+      "title": {
+        "zh": "解放奴隶宣言生效",
+        "en": "The Emancipation Proclamation takes effect"
+      },
+      "summary": {
+        "zh": "宣言将美国内战与废奴进程更紧密地联系起来。",
+        "en": "The proclamation connected the Civil War more directly with emancipation."
+      },
+      "sourceIds": [
+        "event-emancipation"
+      ]
+    },
+    {
+      "id": "meiji-restoration",
+      "civilizationId": "edo",
+      "date": {
+        "start": 1868,
+        "end": 1868,
+        "approximate": false
+      },
+      "title": {
+        "zh": "明治维新与幕府结束",
+        "en": "The Meiji Restoration and the end of the shogunate"
+      },
+      "summary": {
+        "zh": "权力重组开启了日本新的国家建设阶段。",
+        "en": "A reordering of power opened a new phase of state-building in Japan."
+      },
+      "sourceIds": [
+        "event-meiji-restoration"
+      ]
+    },
+    {
+      "id": "waitangi",
+      "civilizationId": "maori",
+      "date": {
+        "start": 1840,
+        "end": 1840,
+        "approximate": false
+      },
+      "title": {
+        "zh": "怀唐伊条约签署",
+        "en": "Signing of the Treaty of Waitangi"
+      },
+      "summary": {
+        "zh": "不同语言版本及其解释持续影响毛利人与国家的关系。",
+        "en": "Different language versions and their interpretation continue to shape relations between Māori and the state."
+      },
+      "sourceIds": [
+        "event-waitangi"
+      ]
+    }
+  ]
+}

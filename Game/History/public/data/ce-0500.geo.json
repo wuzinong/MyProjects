@@ -1,0 +1,193 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "byzantine",
+        "snapshotId": "ce-0500",
+        "sourceIds": [
+          "civilization-byzantine"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              22,
+              42
+            ],
+            [
+              22,
+              38
+            ],
+            [
+              26,
+              35
+            ],
+            [
+              34,
+              35
+            ],
+            [
+              37,
+              39
+            ],
+            [
+              30,
+              43
+            ],
+            [
+              22,
+              42
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "gupta",
+        "snapshotId": "ce-0500",
+        "sourceIds": [
+          "civilization-gupta"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75,
+              30
+            ],
+            [
+              77,
+              22
+            ],
+            [
+              84,
+              20
+            ],
+            [
+              90,
+              24
+            ],
+            [
+              87,
+              29
+            ],
+            [
+              75,
+              30
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "maya",
+        "snapshotId": "ce-0500",
+        "sourceIds": [
+          "civilization-maya"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -93,
+              21
+            ],
+            [
+              -93,
+              17
+            ],
+            [
+              -90,
+              14
+            ],
+            [
+              -86,
+              17
+            ],
+            [
+              -87,
+              22
+            ],
+            [
+              -93,
+              21
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "aksum",
+        "snapshotId": "ce-0500",
+        "sourceIds": [
+          "civilization-aksum"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36,
+              16
+            ],
+            [
+              35,
+              12
+            ],
+            [
+              39,
+              9
+            ],
+            [
+              43,
+              12
+            ],
+            [
+              41,
+              16
+            ],
+            [
+              36,
+              16
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

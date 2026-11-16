@@ -1,0 +1,105 @@
+{
+  "snapshotId": "ce-0200",
+  "events": [
+    {
+      "id": "antonine-plague",
+      "civilizationId": "rome",
+      "date": {
+        "start": 165,
+        "end": 180,
+        "approximate": false
+      },
+      "title": {
+        "zh": "安东尼瘟疫",
+        "en": "The Antonine Plague"
+      },
+      "summary": {
+        "zh": "疫情影响了罗马世界的人口与军政活动。",
+        "en": "Disease affected population and military and civic activity in the Roman world."
+      },
+      "sourceIds": [
+        "event-antonine-plague"
+      ]
+    },
+    {
+      "id": "caracalla-citizenship",
+      "civilizationId": "rome",
+      "date": {
+        "start": 212,
+        "end": 212,
+        "approximate": false
+      },
+      "title": {
+        "zh": "罗马公民权扩展",
+        "en": "Roman citizenship extended"
+      },
+      "summary": {
+        "zh": "卡拉卡拉的法令扩大了帝国内自由居民的公民权。",
+        "en": "Caracalla’s edict extended citizenship among the empire’s free inhabitants."
+      },
+      "sourceIds": [
+        "event-caracalla-citizenship"
+      ]
+    },
+    {
+      "id": "yellow-turbans",
+      "civilizationId": "han",
+      "date": {
+        "start": 184,
+        "end": 184,
+        "approximate": false
+      },
+      "title": {
+        "zh": "黄巾起义",
+        "en": "The Yellow Turban uprising"
+      },
+      "summary": {
+        "zh": "大规模动乱加剧了东汉末期的政治危机。",
+        "en": "A major uprising deepened the political crisis of the late Eastern Han."
+      },
+      "sourceIds": [
+        "event-yellow-turbans"
+      ]
+    },
+    {
+      "id": "kanishka",
+      "civilizationId": "kushan",
+      "date": {
+        "start": 127,
+        "end": 150,
+        "approximate": true
+      },
+      "title": {
+        "zh": "迦腻色伽时期",
+        "en": "The age of Kanishka"
+      },
+      "summary": {
+        "zh": "贵霜连接中亚与南亚，并支持多种宗教与艺术活动。",
+        "en": "Kushan networks linked Central and South Asia and supported varied religious and artistic activity."
+      },
+      "sourceIds": [
+        "event-kanishka"
+      ]
+    },
+    {
+      "id": "tikal-stela",
+      "civilizationId": "maya",
+      "date": {
+        "start": 292,
+        "end": 292,
+        "approximate": false
+      },
+      "title": {
+        "zh": "蒂卡尔早期纪年碑",
+        "en": "An early dated stela at Tikal"
+      },
+      "summary": {
+        "zh": "石碑记录为重建玛雅城市的历史提供线索。",
+        "en": "A dated monument provides evidence for reconstructing Maya urban history."
+      },
+      "sourceIds": [
+        "event-tikal-stela"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "snapshotId": "ce-0800",
+  "events": [
+    {
+      "id": "baghdad-founded",
+      "civilizationId": "abbasid",
+      "date": {
+        "start": 762,
+        "end": 762,
+        "approximate": false
+      },
+      "title": {
+        "zh": "巴格达建城",
+        "en": "Foundation of Baghdad"
+      },
+      "summary": {
+        "zh": "新都成为阿拔斯政治与文化活动的重要中心。",
+        "en": "The new capital became an important center of Abbasid political and cultural life."
+      },
+      "sourceIds": [
+        "medieval",
+        "baghdad-reference"
+      ]
+    },
+    {
+      "id": "charlemagne-crowned",
+      "civilizationId": "carolingian",
+      "date": {
+        "start": 800,
+        "end": 800,
+        "approximate": false
+      },
+      "title": {
+        "zh": "查理曼加冕",
+        "en": "Charlemagne’s coronation"
+      },
+      "summary": {
+        "zh": "罗马的加冕仪式改变了西欧帝国权力的表达。",
+        "en": "The coronation in Rome reshaped the expression of imperial authority in western Europe."
+      },
+      "sourceIds": [
+        "medieval"
+      ]
+    },
+    {
+      "id": "an-lushan",
+      "civilizationId": "tang",
+      "date": {
+        "start": 755,
+        "end": 763,
+        "approximate": false
+      },
+      "title": {
+        "zh": "安史之乱",
+        "en": "The An Lushan Rebellion"
+      },
+      "summary": {
+        "zh": "叛乱及战后变化重塑了唐代中央与地方的关系。",
+        "en": "Rebellion and its aftermath reshaped relations between the Tang center and its regions."
+      },
+      "sourceIds": [
+        "event-an-lushan"
+      ]
+    },
+    {
+      "id": "verdun",
+      "civilizationId": "carolingian",
+      "date": {
+        "start": 843,
+        "end": 843,
+        "approximate": false
+      },
+      "title": {
+        "zh": "凡尔登条约",
+        "en": "The Treaty of Verdun"
+      },
+      "summary": {
+        "zh": "王朝继承者以条约划分加洛林统治的诸地。",
+        "en": "Dynastic heirs divided Carolingian realms by treaty."
+      },
+      "sourceIds": [
+        "event-verdun"
+      ]
+    },
+    {
+      "id": "diamond-sutra",
+      "civilizationId": "tang",
+      "date": {
+        "start": 868,
+        "end": 868,
+        "approximate": false
+      },
+      "title": {
+        "zh": "有纪年的金刚经印本",
+        "en": "A dated printed Diamond Sutra"
+      },
+      "summary": {
+        "zh": "保存的卷轴为研究早期木版印刷提供了重要实物。",
+        "en": "The surviving scroll is important physical evidence for early woodblock printing."
+      },
+      "sourceIds": [
+        "event-diamond-sutra"
+      ]
+    }
+  ]
+}

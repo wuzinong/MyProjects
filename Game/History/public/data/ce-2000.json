@@ -1,0 +1,106 @@
+{
+  "snapshotId": "ce-2000",
+  "events": [
+    {
+      "id": "china-wto",
+      "civilizationId": "prc",
+      "date": {
+        "start": 2001,
+        "end": 2001,
+        "approximate": false
+      },
+      "title": {
+        "zh": "中国加入世界贸易组织",
+        "en": "China joins the WTO"
+      },
+      "summary": {
+        "zh": "入世成为中国参与国际贸易制度的重要节点。",
+        "en": "Membership marked an important step in China’s participation in international trade institutions."
+      },
+      "sourceIds": [
+        "wto-official",
+        "event-china-wto"
+      ]
+    },
+    {
+      "id": "india-reforms",
+      "civilizationId": "india",
+      "date": {
+        "start": 1991,
+        "end": 1991,
+        "approximate": false
+      },
+      "title": {
+        "zh": "印度经济改革",
+        "en": "India’s economic reforms"
+      },
+      "summary": {
+        "zh": "政策调整扩大了市场机制与国际经济联系。",
+        "en": "Policy changes expanded market mechanisms and international economic connections."
+      },
+      "sourceIds": [
+        "event-india-reforms"
+      ]
+    },
+    {
+      "id": "south-africa-election",
+      "civilizationId": "south-africa",
+      "date": {
+        "start": 1994,
+        "end": 1994,
+        "approximate": false
+      },
+      "title": {
+        "zh": "南非首次普选",
+        "en": "South Africa’s first universal-suffrage election"
+      },
+      "summary": {
+        "zh": "全国性选举标志着从种族隔离向民主制度的转变。",
+        "en": "The national election marked a transition from apartheid to democratic institutions."
+      },
+      "sourceIds": [
+        "event-south-africa-election"
+      ]
+    },
+    {
+      "id": "euro-launched",
+      "civilizationId": "eu",
+      "date": {
+        "start": 1999,
+        "end": 1999,
+        "approximate": false
+      },
+      "title": {
+        "zh": "欧元启动",
+        "en": "Launch of the euro"
+      },
+      "summary": {
+        "zh": "共同货币先用于金融与记账，纸币硬币随后发行。",
+        "en": "The common currency began in financial and accounting use before notes and coins followed."
+      },
+      "sourceIds": [
+        "event-euro-launched"
+      ]
+    },
+    {
+      "id": "sydney-olympics",
+      "civilizationId": "australia",
+      "date": {
+        "start": 2000,
+        "end": 2000,
+        "approximate": false
+      },
+      "title": {
+        "zh": "悉尼奥运会",
+        "en": "The Sydney Olympic Games"
+      },
+      "summary": {
+        "zh": "国际体育赛事把全球观众的目光带到悉尼。",
+        "en": "The international sporting event brought global attention to Sydney."
+      },
+      "sourceIds": [
+        "event-sydney-olympics"
+      ]
+    }
+  ]
+}

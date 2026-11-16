@@ -1,0 +1,105 @@
+{
+  "snapshotId": "bce-0500",
+  "events": [
+    {
+      "id": "cyrus-babylon",
+      "civilizationId": "persia",
+      "date": {
+        "start": -539,
+        "end": -539,
+        "approximate": false
+      },
+      "title": {
+        "zh": "居鲁士进入巴比伦",
+        "en": "Cyrus takes Babylon"
+      },
+      "summary": {
+        "zh": "巴比伦被纳入阿契美尼德统治体系。",
+        "en": "Babylon entered the Achaemenid imperial system."
+      },
+      "sourceIds": [
+        "event-cyrus-babylon"
+      ]
+    },
+    {
+      "id": "persia-egypt",
+      "civilizationId": "persia",
+      "date": {
+        "start": -525,
+        "end": -525,
+        "approximate": false
+      },
+      "title": {
+        "zh": "波斯征服埃及",
+        "en": "Persian conquest of Egypt"
+      },
+      "summary": {
+        "zh": "冈比西斯二世将埃及纳入波斯帝国。",
+        "en": "Cambyses II brought Egypt into the Persian Empire."
+      },
+      "sourceIds": [
+        "event-persia-egypt"
+      ]
+    },
+    {
+      "id": "athens-reforms",
+      "civilizationId": "greek",
+      "date": {
+        "start": -508,
+        "end": -507,
+        "approximate": false
+      },
+      "title": {
+        "zh": "克里斯提尼改革",
+        "en": "Cleisthenes’ reforms"
+      },
+      "summary": {
+        "zh": "雅典的公民组织与政治参与方式发生变化。",
+        "en": "Civic organization and political participation changed in Athens."
+      },
+      "sourceIds": [
+        "event-athens-reforms"
+      ]
+    },
+    {
+      "id": "marathon",
+      "civilizationId": "greek",
+      "date": {
+        "start": -490,
+        "end": -490,
+        "approximate": false
+      },
+      "title": {
+        "zh": "马拉松战役",
+        "en": "Battle of Marathon"
+      },
+      "summary": {
+        "zh": "希腊城邦与波斯军队在阿提卡交战。",
+        "en": "Greek forces and a Persian expedition fought in Attica."
+      },
+      "sourceIds": [
+        "event-marathon"
+      ]
+    },
+    {
+      "id": "confucius",
+      "civilizationId": "zhou",
+      "date": {
+        "start": -551,
+        "end": -479,
+        "approximate": false
+      },
+      "title": {
+        "zh": "孔子的生涯",
+        "en": "The life of Confucius"
+      },
+      "summary": {
+        "zh": "其教学与思想成为后世儒家传统的重要基础。",
+        "en": "His teaching became an important foundation of later Confucian traditions."
+      },
+      "sourceIds": [
+        "event-confucius"
+      ]
+    }
+  ]
+}

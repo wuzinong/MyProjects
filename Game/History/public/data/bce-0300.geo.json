@@ -1,0 +1,151 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "hellenistic",
+        "snapshotId": "bce-0300",
+        "sourceIds": [
+          "civilization-hellenistic"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20,
+              41
+            ],
+            [
+              26,
+              35
+            ],
+            [
+              29,
+              30
+            ],
+            [
+              34,
+              30
+            ],
+            [
+              36,
+              36
+            ],
+            [
+              28,
+              41
+            ],
+            [
+              20,
+              41
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "maurya",
+        "snapshotId": "bce-0300",
+        "sourceIds": [
+          "civilization-maurya"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72,
+              32
+            ],
+            [
+              70,
+              27
+            ],
+            [
+              74,
+              20
+            ],
+            [
+              83,
+              18
+            ],
+            [
+              89,
+              25
+            ],
+            [
+              85,
+              29
+            ],
+            [
+              72,
+              32
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "zhou",
+        "snapshotId": "bce-0300",
+        "sourceIds": [
+          "civilization-zhou"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105,
+              37
+            ],
+            [
+              106,
+              31
+            ],
+            [
+              115,
+              29
+            ],
+            [
+              121,
+              33
+            ],
+            [
+              117,
+              38
+            ],
+            [
+              105,
+              37
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "title": "Natural Earth land, 1:110 million, distributed by world-atlas",
+  "source": "https://www.naturalearthdata.com/",
+  "terms": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "license": "Public domain",
+  "processing": "Land outlines rendered to an original equirectangular atlas texture; no country borders or historical coastline reconstruction."
+}

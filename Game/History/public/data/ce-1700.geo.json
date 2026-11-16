@@ -1,0 +1,255 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "qing",
+        "snapshotId": "ce-1700",
+        "sourceIds": [
+          "civilization-qing"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              103,
+              43
+            ],
+            [
+              99,
+              34
+            ],
+            [
+              102,
+              25
+            ],
+            [
+              113,
+              22
+            ],
+            [
+              121,
+              29
+            ],
+            [
+              126,
+              36
+            ],
+            [
+              121,
+              44
+            ],
+            [
+              103,
+              43
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "mughal",
+        "snapshotId": "ce-1700",
+        "sourceIds": [
+          "civilization-mughal"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              70,
+              32
+            ],
+            [
+              68,
+              26
+            ],
+            [
+              74,
+              19
+            ],
+            [
+              83,
+              19
+            ],
+            [
+              88,
+              26
+            ],
+            [
+              79,
+              33
+            ],
+            [
+              70,
+              32
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "edo",
+        "snapshotId": "ce-1700",
+        "sourceIds": [
+          "civilization-edo"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              130,
+              35
+            ],
+            [
+              132,
+              31
+            ],
+            [
+              137,
+              33
+            ],
+            [
+              143,
+              36
+            ],
+            [
+              142,
+              41
+            ],
+            [
+              137,
+              39
+            ],
+            [
+              130,
+              35
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "england",
+        "snapshotId": "ce-1700",
+        "sourceIds": [
+          "civilization-england"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5,
+              55
+            ],
+            [
+              -5,
+              51
+            ],
+            [
+              -1,
+              50
+            ],
+            [
+              2,
+              52
+            ],
+            [
+              0,
+              55
+            ],
+            [
+              -5,
+              55
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "france",
+        "snapshotId": "ce-1700",
+        "sourceIds": [
+          "civilization-france"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5,
+              49
+            ],
+            [
+              -2,
+              45
+            ],
+            [
+              2,
+              42
+            ],
+            [
+              7,
+              44
+            ],
+            [
+              8,
+              49
+            ],
+            [
+              2,
+              51
+            ],
+            [
+              -5,
+              49
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "ming",
+        "snapshotId": "ce-1600",
+        "sourceIds": [
+          "civilization-ming"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              102,
+              40
+            ],
+            [
+              99,
+              31
+            ],
+            [
+              104,
+              24
+            ],
+            [
+              115,
+              23
+            ],
+            [
+              123,
+              31
+            ],
+            [
+              118,
+              41
+            ],
+            [
+              102,
+              40
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "mughal",
+        "snapshotId": "ce-1600",
+        "sourceIds": [
+          "civilization-mughal"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              70,
+              32
+            ],
+            [
+              68,
+              26
+            ],
+            [
+              74,
+              19
+            ],
+            [
+              83,
+              19
+            ],
+            [
+              88,
+              26
+            ],
+            [
+              79,
+              33
+            ],
+            [
+              70,
+              32
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "england",
+        "snapshotId": "ce-1600",
+        "sourceIds": [
+          "civilization-england"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5,
+              55
+            ],
+            [
+              -5,
+              51
+            ],
+            [
+              -1,
+              50
+            ],
+            [
+              2,
+              52
+            ],
+            [
+              0,
+              55
+            ],
+            [
+              -5,
+              55
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "azuchi",
+        "snapshotId": "ce-1600",
+        "sourceIds": [
+          "civilization-azuchi"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              130,
+              35
+            ],
+            [
+              132,
+              31
+            ],
+            [
+              138,
+              33
+            ],
+            [
+              141,
+              37
+            ],
+            [
+              137,
+              38
+            ],
+            [
+              130,
+              35
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "ottoman",
+        "snapshotId": "ce-1600",
+        "sourceIds": [
+          "civilization-ottoman"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24,
+              42
+            ],
+            [
+              24,
+              39
+            ],
+            [
+              28,
+              36
+            ],
+            [
+              38,
+              35
+            ],
+            [
+              42,
+              38
+            ],
+            [
+              34,
+              42
+            ],
+            [
+              24,
+              42
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "snapshotId": "ce-1000",
+  "events": [
+    {
+      "id": "song-founded",
+      "civilizationId": "song",
+      "date": {
+        "start": 960,
+        "end": 960,
+        "approximate": false
+      },
+      "title": {
+        "zh": "宋朝建立",
+        "en": "Foundation of the Song dynasty"
+      },
+      "summary": {
+        "zh": "赵匡胤建立宋朝，开启新的政治整合。",
+        "en": "Zhao Kuangyin established the Song dynasty and a new political consolidation."
+      },
+      "sourceIds": [
+        "event-song-founded"
+      ]
+    },
+    {
+      "id": "bi-sheng",
+      "civilizationId": "song",
+      "date": {
+        "start": 1041,
+        "end": 1048,
+        "approximate": true
+      },
+      "title": {
+        "zh": "毕昇的活字印刷",
+        "en": "Bi Sheng’s movable type"
+      },
+      "summary": {
+        "zh": "可重复使用的字模为印刷技术提供了新的方案。",
+        "en": "Reusable individual characters offered a new approach to printing."
+      },
+      "sourceIds": [
+        "event-bi-sheng"
+      ]
+    },
+    {
+      "id": "schism-1054",
+      "civilizationId": "byzantine",
+      "date": {
+        "start": 1054,
+        "end": 1054,
+        "approximate": false
+      },
+      "title": {
+        "zh": "东西教会关系的裂痕",
+        "en": "The East–West Schism"
+      },
+      "summary": {
+        "zh": "这一年成为描述长期教会分裂过程的重要标记。",
+        "en": "This year became a major marker in a longer process of ecclesiastical separation."
+      },
+      "sourceIds": [
+        "event-schism-1054"
+      ]
+    },
+    {
+      "id": "brihadisvara",
+      "civilizationId": "chola",
+      "date": {
+        "start": 1010,
+        "end": 1010,
+        "approximate": false
+      },
+      "title": {
+        "zh": "布里哈迪希瓦拉神庙",
+        "en": "Brihadisvara Temple"
+      },
+      "summary": {
+        "zh": "坦贾武尔的大型神庙体现了朱罗建筑与王室赞助。",
+        "en": "The major temple at Thanjavur reflects Chola architecture and royal patronage."
+      },
+      "sourceIds": [
+        "event-brihadisvara"
+      ]
+    },
+    {
+      "id": "chola-maritime",
+      "civilizationId": "chola",
+      "date": {
+        "start": 1025,
+        "end": 1025,
+        "approximate": false
+      },
+      "title": {
+        "zh": "朱罗的海上远征",
+        "en": "Chola maritime expedition"
+      },
+      "summary": {
+        "zh": "跨海行动说明南亚与东南亚海路的重要性。",
+        "en": "The expedition illustrates the importance of sea routes between South and Southeast Asia."
+      },
+      "sourceIds": [
+        "event-chola-maritime"
+      ]
+    }
+  ]
+}

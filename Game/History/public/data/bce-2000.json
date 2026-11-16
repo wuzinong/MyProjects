@@ -1,0 +1,105 @@
+{
+  "snapshotId": "bce-2000",
+  "events": [
+    {
+      "id": "ur-third",
+      "civilizationId": "sumer",
+      "date": {
+        "start": -2112,
+        "end": -2004,
+        "approximate": true
+      },
+      "title": {
+        "zh": "乌尔第三王朝",
+        "en": "The Third Dynasty of Ur"
+      },
+      "summary": {
+        "zh": "乌尔成为南部美索不达米亚政治的重要中心。",
+        "en": "Ur became a major political center in southern Mesopotamia."
+      },
+      "sourceIds": [
+        "event-ur-third"
+      ]
+    },
+    {
+      "id": "ur-nammu-law",
+      "civilizationId": "sumer",
+      "date": {
+        "start": -2100,
+        "end": -2100,
+        "approximate": true
+      },
+      "title": {
+        "zh": "乌尔纳姆法典",
+        "en": "The laws of Ur-Nammu"
+      },
+      "summary": {
+        "zh": "留存的法条提供了早期书面法律的证据。",
+        "en": "Surviving provisions provide evidence of early written law."
+      },
+      "sourceIds": [
+        "event-ur-nammu-law"
+      ]
+    },
+    {
+      "id": "middle-kingdom",
+      "civilizationId": "egypt",
+      "date": {
+        "start": -2055,
+        "end": -2055,
+        "approximate": true
+      },
+      "title": {
+        "zh": "埃及中王国开始",
+        "en": "Beginning of Egypt’s Middle Kingdom"
+      },
+      "summary": {
+        "zh": "重新统一的王权开启了新的政治阶段。",
+        "en": "Reunification opened a new phase of Egyptian kingship."
+      },
+      "sourceIds": [
+        "event-middle-kingdom"
+      ]
+    },
+    {
+      "id": "harappan-transition",
+      "civilizationId": "indus",
+      "date": {
+        "start": -1900,
+        "end": -1300,
+        "approximate": true
+      },
+      "title": {
+        "zh": "哈拉帕城市体系转变",
+        "en": "Transformation of Harappan cities"
+      },
+      "summary": {
+        "zh": "大型城市衰退后，聚落与文化传统并未全部消失。",
+        "en": "Settlement and cultural traditions continued after large urban centers declined."
+      },
+      "sourceIds": [
+        "event-harappan-transition"
+      ]
+    },
+    {
+      "id": "knossos-palace",
+      "civilizationId": "minoan",
+      "date": {
+        "start": -1900,
+        "end": -1700,
+        "approximate": true
+      },
+      "title": {
+        "zh": "克诺索斯早期宫殿",
+        "en": "Early palaces at Knossos"
+      },
+      "summary": {
+        "zh": "克里特岛的宫殿中心联系着生产、储存与仪式活动。",
+        "en": "Palatial centers connected production, storage, and ritual on Crete."
+      },
+      "sourceIds": [
+        "event-knossos-palace"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "prc",
+        "snapshotId": "ce-2020",
+        "sourceIds": [
+          "civilization-prc"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              103,
+              42
+            ],
+            [
+              99,
+              34
+            ],
+            [
+              102,
+              25
+            ],
+            [
+              113,
+              22
+            ],
+            [
+              122,
+              29
+            ],
+            [
+              127,
+              38
+            ],
+            [
+              121,
+              44
+            ],
+            [
+              103,
+              42
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "india",
+        "snapshotId": "ce-2020",
+        "sourceIds": [
+          "civilization-india"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72,
+              29
+            ],
+            [
+              73,
+              18
+            ],
+            [
+              78,
+              8
+            ],
+            [
+              82,
+              16
+            ],
+            [
+              89,
+              22
+            ],
+            [
+              87,
+              27
+            ],
+            [
+              78,
+              32
+            ],
+            [
+              72,
+              29
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "usa",
+        "snapshotId": "ce-2020",
+        "sourceIds": [
+          "civilization-usa"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -123,
+              48
+            ],
+            [
+              -123,
+              42
+            ],
+            [
+              -116,
+              33
+            ],
+            [
+              -97,
+              28
+            ],
+            [
+              -78,
+              34
+            ],
+            [
+              -71,
+              44
+            ],
+            [
+              -83,
+              45
+            ],
+            [
+              -99,
+              48
+            ],
+            [
+              -112,
+              49
+            ],
+            [
+              -123,
+              48
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "eu",
+        "snapshotId": "ce-2020",
+        "sourceIds": [
+          "civilization-eu"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2,
+              49
+            ],
+            [
+              3,
+              44
+            ],
+            [
+              10,
+              45
+            ],
+            [
+              17,
+              48
+            ],
+            [
+              14,
+              54
+            ],
+            [
+              5,
+              54
+            ],
+            [
+              -2,
+              49
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "australia",
+        "snapshotId": "ce-2020",
+        "sourceIds": [
+          "civilization-australia"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115,
+              -22
+            ],
+            [
+              115,
+              -29
+            ],
+            [
+              123,
+              -34
+            ],
+            [
+              137,
+              -39
+            ],
+            [
+              149,
+              -37
+            ],
+            [
+              152,
+              -27
+            ],
+            [
+              139,
+              -17
+            ],
+            [
+              127,
+              -15
+            ],
+            [
+              115,
+              -22
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

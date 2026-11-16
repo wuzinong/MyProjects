@@ -1,0 +1,185 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "egypt",
+        "snapshotId": "bce-1500",
+        "sourceIds": [
+          "ancient"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29,
+              31.5
+            ],
+            [
+              30,
+              25
+            ],
+            [
+              32,
+              22
+            ],
+            [
+              34,
+              25
+            ],
+            [
+              33,
+              31.5
+            ],
+            [
+              29,
+              31.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "shang",
+        "snapshotId": "bce-1500",
+        "sourceIds": [
+          "civilization-shang"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110,
+              37
+            ],
+            [
+              110,
+              33
+            ],
+            [
+              115,
+              32
+            ],
+            [
+              119,
+              35
+            ],
+            [
+              116,
+              38
+            ],
+            [
+              110,
+              37
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "hittite",
+        "snapshotId": "bce-1500",
+        "sourceIds": [
+          "civilization-hittite"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30,
+              40
+            ],
+            [
+              31,
+              36
+            ],
+            [
+              36,
+              35
+            ],
+            [
+              40,
+              38
+            ],
+            [
+              36,
+              41
+            ],
+            [
+              30,
+              40
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "olmec",
+        "snapshotId": "bce-1500",
+        "sourceIds": [
+          "civilization-olmec"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -96,
+              19
+            ],
+            [
+              -95,
+              17
+            ],
+            [
+              -91,
+              17
+            ],
+            [
+              -92,
+              19
+            ],
+            [
+              -96,
+              19
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

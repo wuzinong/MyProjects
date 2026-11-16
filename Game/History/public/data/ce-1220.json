@@ -1,0 +1,105 @@
+{
+  "snapshotId": "ce-1220",
+  "events": [
+    {
+      "id": "mongol-founded",
+      "civilizationId": "mongol",
+      "date": {
+        "start": 1206,
+        "end": 1206,
+        "approximate": false
+      },
+      "title": {
+        "zh": "蒙古帝国形成",
+        "en": "Formation of the Mongol Empire"
+      },
+      "summary": {
+        "zh": "铁木真被尊为成吉思汗，草原政治进入新的阶段。",
+        "en": "Temujin became Genghis Khan, marking a new stage in steppe politics."
+      },
+      "sourceIds": [
+        "event-mongol-founded"
+      ]
+    },
+    {
+      "id": "mongol-zhongdu",
+      "civilizationId": "mongol",
+      "date": {
+        "start": 1215,
+        "end": 1215,
+        "approximate": false
+      },
+      "title": {
+        "zh": "蒙古军攻取中都",
+        "en": "Mongol capture of Zhongdu"
+      },
+      "summary": {
+        "zh": "金朝的都城在蒙古扩张中陷落。",
+        "en": "The Jin capital fell during Mongol expansion."
+      },
+      "sourceIds": [
+        "event-mongol-zhongdu"
+      ]
+    },
+    {
+      "id": "zhu-xi",
+      "civilizationId": "song",
+      "date": {
+        "start": 1130,
+        "end": 1200,
+        "approximate": false
+      },
+      "title": {
+        "zh": "朱熹的学术活动",
+        "en": "The scholarship of Zhu Xi"
+      },
+      "summary": {
+        "zh": "其注释与教学对后世儒学产生持续影响。",
+        "en": "His commentaries and teaching shaped later Confucian scholarship."
+      },
+      "sourceIds": [
+        "event-zhu-xi"
+      ]
+    },
+    {
+      "id": "angkor-wat",
+      "civilizationId": "khmer",
+      "date": {
+        "start": 1113,
+        "end": 1150,
+        "approximate": true
+      },
+      "title": {
+        "zh": "吴哥窟建设",
+        "en": "Construction of Angkor Wat"
+      },
+      "summary": {
+        "zh": "大型寺庙建筑与水利景观构成高棉都城的重要部分。",
+        "en": "Monumental temple building formed part of a capital shaped by water management."
+      },
+      "sourceIds": [
+        "event-angkor-wat"
+      ]
+    },
+    {
+      "id": "magna-carta",
+      "civilizationId": "england",
+      "date": {
+        "start": 1215,
+        "end": 1215,
+        "approximate": false
+      },
+      "title": {
+        "zh": "大宪章",
+        "en": "Magna Carta"
+      },
+      "summary": {
+        "zh": "王权与贵族之间的冲突产生了这一历史文书。",
+        "en": "Conflict between the crown and barons produced this historical charter."
+      },
+      "sourceIds": [
+        "event-magna-carta"
+      ]
+    }
+  ]
+}

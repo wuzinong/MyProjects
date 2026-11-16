@@ -1,0 +1,106 @@
+{
+  "snapshotId": "bce-3000",
+  "events": [
+    {
+      "id": "egypt-hieroglyphs",
+      "civilizationId": "egypt",
+      "date": {
+        "start": -3400,
+        "end": -3200,
+        "approximate": true
+      },
+      "title": {
+        "zh": "阿拜多斯的早期书写符号",
+        "en": "Early writing signs at Abydos"
+      },
+      "summary": {
+        "zh": "墓葬出土的标记见证了早期埃及书写的发展。",
+        "en": "Marks recovered from burials document the development of early Egyptian writing."
+      },
+      "sourceIds": [
+        "event-egypt-hieroglyphs"
+      ]
+    },
+    {
+      "id": "papyrus",
+      "civilizationId": "egypt",
+      "date": {
+        "start": -3000,
+        "end": -3000,
+        "approximate": true
+      },
+      "title": {
+        "zh": "纸草的早期使用",
+        "en": "Early use of papyrus"
+      },
+      "summary": {
+        "zh": "尼罗河植物被加工成书写材料。",
+        "en": "Plants from the Nile were processed into a writing material."
+      },
+      "sourceIds": [
+        "event-papyrus",
+        "ancient"
+      ]
+    },
+    {
+      "id": "kot-diji",
+      "civilizationId": "indus",
+      "date": {
+        "start": -2800,
+        "end": -2600,
+        "approximate": true
+      },
+      "title": {
+        "zh": "科特迪吉阶段",
+        "en": "The Kot Diji phase"
+      },
+      "summary": {
+        "zh": "区域聚落的发展先于成熟哈拉帕城市网络。",
+        "en": "Regional settlements developed before mature Harappan urban networks."
+      },
+      "sourceIds": [
+        "event-kot-diji"
+      ]
+    },
+    {
+      "id": "liangzhu-emerges",
+      "civilizationId": "liangzhu",
+      "date": {
+        "start": -3300,
+        "end": -2300,
+        "approximate": true
+      },
+      "title": {
+        "zh": "良渚区域社会形成",
+        "en": "Liangzhu regional society"
+      },
+      "summary": {
+        "zh": "稻作农业与玉器礼仪共同构成当地社会的鲜明特征。",
+        "en": "Rice farming and jade ritual objects characterize this regional society."
+      },
+      "sourceIds": [
+        "event-liangzhu-emerges"
+      ]
+    },
+    {
+      "id": "sumer-temples",
+      "civilizationId": "sumer",
+      "date": {
+        "start": -3500,
+        "end": -3000,
+        "approximate": true
+      },
+      "title": {
+        "zh": "乌鲁克的公共建筑",
+        "en": "Public building at Uruk"
+      },
+      "summary": {
+        "zh": "大型宗教与公共建筑反映出组织劳动的能力。",
+        "en": "Large religious and public buildings reflect coordinated labor."
+      },
+      "sourceIds": [
+        "event-sumer-temples"
+      ]
+    }
+  ]
+}

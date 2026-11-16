@@ -1,0 +1,105 @@
+{
+  "snapshotId": "bce-1000",
+  "events": [
+    {
+      "id": "zhou-conquest",
+      "civilizationId": "zhou",
+      "date": {
+        "start": -1046,
+        "end": -1046,
+        "approximate": true
+      },
+      "title": {
+        "zh": "周取代商",
+        "en": "Zhou replaces Shang"
+      },
+      "summary": {
+        "zh": "周人在北方建立新的政治秩序，年代采用常见纪年。",
+        "en": "The Zhou established a new northern political order; the date follows a common chronology."
+      },
+      "sourceIds": [
+        "event-zhou-conquest"
+      ]
+    },
+    {
+      "id": "zhou-east",
+      "civilizationId": "zhou",
+      "date": {
+        "start": -771,
+        "end": -770,
+        "approximate": true
+      },
+      "title": {
+        "zh": "周王室东迁",
+        "en": "The Zhou court moves east"
+      },
+      "summary": {
+        "zh": "王室东迁与诸侯势力变化开启新的历史阶段。",
+        "en": "The eastward move accompanied a changing balance among regional rulers."
+      },
+      "sourceIds": [
+        "event-zhou-east"
+      ]
+    },
+    {
+      "id": "phoenician-alphabet",
+      "civilizationId": "phoenician",
+      "date": {
+        "start": -1050,
+        "end": -1050,
+        "approximate": true
+      },
+      "title": {
+        "zh": "腓尼基字母传播",
+        "en": "The Phoenician alphabet"
+      },
+      "summary": {
+        "zh": "字母书写随着地中海的交流网络传播。",
+        "en": "Alphabetic writing spread through Mediterranean networks."
+      },
+      "sourceIds": [
+        "event-phoenician-alphabet"
+      ]
+    },
+    {
+      "id": "carthage-foundation",
+      "civilizationId": "phoenician",
+      "date": {
+        "start": -814,
+        "end": -814,
+        "approximate": true
+      },
+      "title": {
+        "zh": "迦太基的传统建城年代",
+        "en": "Traditional foundation of Carthage"
+      },
+      "summary": {
+        "zh": "这一传统年代不等同于所有考古遗迹的精确起点。",
+        "en": "This traditional date is not a precise starting date for all archaeological remains."
+      },
+      "sourceIds": [
+        "event-carthage-foundation"
+      ]
+    },
+    {
+      "id": "lapita-voyages",
+      "civilizationId": "lapita",
+      "date": {
+        "start": -1600,
+        "end": -500,
+        "approximate": true
+      },
+      "title": {
+        "zh": "拉皮塔文化的海上扩散",
+        "en": "Lapita maritime expansion"
+      },
+      "summary": {
+        "zh": "带有特色陶器的航海群体连接了西南太平洋岛屿。",
+        "en": "Seafaring communities associated with distinctive pottery connected southwestern Pacific islands."
+      },
+      "sourceIds": [
+        "event-lapita-voyages"
+      ]
+    }
+  ]
+}

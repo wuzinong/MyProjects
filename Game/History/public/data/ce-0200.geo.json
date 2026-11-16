@@ -1,0 +1,197 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "rome",
+        "snapshotId": "ce-0200",
+        "sourceIds": [
+          "civilization-rome"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7,
+              46
+            ],
+            [
+              7,
+              43
+            ],
+            [
+              10,
+              38
+            ],
+            [
+              15,
+              36
+            ],
+            [
+              18,
+              41
+            ],
+            [
+              14,
+              46
+            ],
+            [
+              7,
+              46
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "han",
+        "snapshotId": "ce-0200",
+        "sourceIds": [
+          "civilization-han"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              103,
+              40
+            ],
+            [
+              99,
+              35
+            ],
+            [
+              103,
+              27
+            ],
+            [
+              114,
+              23
+            ],
+            [
+              122,
+              30
+            ],
+            [
+              119,
+              40
+            ],
+            [
+              103,
+              40
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "kushan",
+        "snapshotId": "ce-0200",
+        "sourceIds": [
+          "civilization-kushan"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              66,
+              37
+            ],
+            [
+              69,
+              28
+            ],
+            [
+              75,
+              26
+            ],
+            [
+              78,
+              31
+            ],
+            [
+              73,
+              38
+            ],
+            [
+              66,
+              37
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "maya",
+        "snapshotId": "ce-0200",
+        "sourceIds": [
+          "civilization-maya"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -93,
+              21
+            ],
+            [
+              -93,
+              17
+            ],
+            [
+              -90,
+              14
+            ],
+            [
+              -86,
+              17
+            ],
+            [
+              -87,
+              22
+            ],
+            [
+              -93,
+              21
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

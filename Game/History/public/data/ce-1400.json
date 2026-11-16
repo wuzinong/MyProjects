@@ -1,0 +1,105 @@
+{
+  "snapshotId": "ce-1400",
+  "events": [
+    {
+      "id": "zheng-he",
+      "civilizationId": "ming",
+      "date": {
+        "start": 1405,
+        "end": 1433,
+        "approximate": false
+      },
+      "title": {
+        "zh": "郑和下西洋",
+        "en": "The voyages of Zheng He"
+      },
+      "summary": {
+        "zh": "明代船队穿行于印度洋贸易与外交网络。",
+        "en": "Ming fleets traveled through Indian Ocean trading and diplomatic networks."
+      },
+      "sourceIds": [
+        "event-zheng-he"
+      ]
+    },
+    {
+      "id": "constantinople-1453",
+      "civilizationId": "ottoman",
+      "date": {
+        "start": 1453,
+        "end": 1453,
+        "approximate": false
+      },
+      "title": {
+        "zh": "君士坦丁堡易主",
+        "en": "The fall of Constantinople"
+      },
+      "summary": {
+        "zh": "奥斯曼征服改变了城市及周边区域的政治格局。",
+        "en": "The Ottoman conquest changed the political landscape of the city and its region."
+      },
+      "sourceIds": [
+        "event-constantinople-1453"
+      ]
+    },
+    {
+      "id": "mansa-musa",
+      "civilizationId": "mali",
+      "date": {
+        "start": 1324,
+        "end": 1325,
+        "approximate": false
+      },
+      "title": {
+        "zh": "曼萨穆萨的朝觐",
+        "en": "Mansa Musa’s pilgrimage"
+      },
+      "summary": {
+        "zh": "马里统治者的远行使西非与北非和西亚发生广泛联系。",
+        "en": "The ruler’s journey connected West Africa with North Africa and western Asia."
+      },
+      "sourceIds": [
+        "event-mansa-musa"
+      ]
+    },
+    {
+      "id": "triple-alliance",
+      "civilizationId": "mexica",
+      "date": {
+        "start": 1428,
+        "end": 1428,
+        "approximate": false
+      },
+      "title": {
+        "zh": "阿兹特克三方联盟",
+        "en": "The Aztec Triple Alliance"
+      },
+      "summary": {
+        "zh": "特诺奇蒂特兰等城邦结成新的政治联盟。",
+        "en": "Tenochtitlan and other city-states formed a new political alliance."
+      },
+      "sourceIds": [
+        "event-triple-alliance"
+      ]
+    },
+    {
+      "id": "maori-settlement",
+      "civilizationId": "maori",
+      "date": {
+        "start": 1250,
+        "end": 1300,
+        "approximate": true
+      },
+      "title": {
+        "zh": "波利尼西亚人定居新西兰",
+        "en": "Polynesian settlement of New Zealand"
+      },
+      "summary": {
+        "zh": "航海者到达新西兰，逐步形成后来的毛利社会。",
+        "en": "Voyagers reached New Zealand and developed societies later known as Māori."
+      },
+      "sourceIds": [
+        "event-maori-settlement"
+      ]
+    }
+  ]
+}

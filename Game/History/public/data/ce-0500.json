@@ -1,0 +1,105 @@
+{
+  "snapshotId": "ce-0500",
+  "events": [
+    {
+      "id": "justinian-code",
+      "civilizationId": "byzantine",
+      "date": {
+        "start": 529,
+        "end": 534,
+        "approximate": false
+      },
+      "title": {
+        "zh": "查士丁尼法典编纂",
+        "en": "Justinian’s legal compilation"
+      },
+      "summary": {
+        "zh": "罗马法律被整理成对后世影响深远的文献体系。",
+        "en": "Roman law was organized into a collection influential in later centuries."
+      },
+      "sourceIds": [
+        "event-justinian-code"
+      ]
+    },
+    {
+      "id": "hagia-sophia",
+      "civilizationId": "byzantine",
+      "date": {
+        "start": 532,
+        "end": 537,
+        "approximate": false
+      },
+      "title": {
+        "zh": "圣索菲亚大教堂重建",
+        "en": "Rebuilding Hagia Sophia"
+      },
+      "summary": {
+        "zh": "君士坦丁堡的新建筑展示了帝国的工程与艺术能力。",
+        "en": "The new building in Constantinople displayed imperial engineering and artistic resources."
+      },
+      "sourceIds": [
+        "event-hagia-sophia"
+      ]
+    },
+    {
+      "id": "aryabhata",
+      "civilizationId": "gupta",
+      "date": {
+        "start": 499,
+        "end": 499,
+        "approximate": false
+      },
+      "title": {
+        "zh": "阿耶波多的数学与天文著作",
+        "en": "Aryabhata’s mathematical astronomy"
+      },
+      "summary": {
+        "zh": "其著作讨论了数学方法与天文计算。",
+        "en": "His work discussed mathematical methods and astronomical calculations."
+      },
+      "sourceIds": [
+        "event-aryabhata"
+      ]
+    },
+    {
+      "id": "tikal-378",
+      "civilizationId": "maya",
+      "date": {
+        "start": 378,
+        "end": 378,
+        "approximate": false
+      },
+      "title": {
+        "zh": "蒂卡尔的政治转折",
+        "en": "Political change at Tikal"
+      },
+      "summary": {
+        "zh": "铭文显示蒂卡尔与特奥蒂瓦坎联系下的政治变化。",
+        "en": "Inscriptions record political change connected with contacts with Teotihuacan."
+      },
+      "sourceIds": [
+        "event-tikal-378"
+      ]
+    },
+    {
+      "id": "aksum-yemen",
+      "civilizationId": "aksum",
+      "date": {
+        "start": 525,
+        "end": 525,
+        "approximate": true
+      },
+      "title": {
+        "zh": "阿克苏姆跨越红海",
+        "en": "Aksum crosses the Red Sea"
+      },
+      "summary": {
+        "zh": "阿克苏姆介入阿拉伯半岛南部的政治与宗教冲突。",
+        "en": "Aksum intervened in political and religious conflicts in southern Arabia."
+      },
+      "sourceIds": [
+        "event-aksum-yemen"
+      ]
+    }
+  ]
+}

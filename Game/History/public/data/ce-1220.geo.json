@@ -1,0 +1,197 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "mongol",
+        "snapshotId": "ce-1220",
+        "sourceIds": [
+          "civilization-mongol"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              87,
+              49
+            ],
+            [
+              87,
+              44
+            ],
+            [
+              98,
+              39
+            ],
+            [
+              112,
+              39
+            ],
+            [
+              120,
+              45
+            ],
+            [
+              111,
+              51
+            ],
+            [
+              87,
+              49
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "song",
+        "snapshotId": "ce-1220",
+        "sourceIds": [
+          "civilization-song"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              104,
+              35
+            ],
+            [
+              101,
+              30
+            ],
+            [
+              105,
+              25
+            ],
+            [
+              114,
+              23
+            ],
+            [
+              122,
+              29
+            ],
+            [
+              119,
+              36
+            ],
+            [
+              104,
+              35
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "khmer",
+        "snapshotId": "ce-1220",
+        "sourceIds": [
+          "civilization-khmer"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              100,
+              17
+            ],
+            [
+              100,
+              13
+            ],
+            [
+              104,
+              10
+            ],
+            [
+              108,
+              12
+            ],
+            [
+              106,
+              17
+            ],
+            [
+              100,
+              17
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "england",
+        "snapshotId": "ce-1220",
+        "sourceIds": [
+          "civilization-england"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5,
+              55
+            ],
+            [
+              -5,
+              51
+            ],
+            [
+              -1,
+              50
+            ],
+            [
+              2,
+              52
+            ],
+            [
+              0,
+              55
+            ],
+            [
+              -5,
+              55
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

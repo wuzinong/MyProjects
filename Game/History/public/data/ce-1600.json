@@ -1,0 +1,105 @@
+{
+  "snapshotId": "ce-1600",
+  "events": [
+    {
+      "id": "ricci-map",
+      "civilizationId": "ming",
+      "date": {
+        "start": 1602,
+        "end": 1602,
+        "approximate": false
+      },
+      "title": {
+        "zh": "坤舆万国全图",
+        "en": "A Chinese-language map of the world"
+      },
+      "summary": {
+        "zh": "利玛窦与中国合作者的制图工作促进了地理知识交流。",
+        "en": "Matteo Ricci and Chinese collaborators exchanged geographic knowledge through cartography."
+      },
+      "sourceIds": [
+        "event-ricci-map"
+      ]
+    },
+    {
+      "id": "taj-mahal",
+      "civilizationId": "mughal",
+      "date": {
+        "start": 1632,
+        "end": 1653,
+        "approximate": false
+      },
+      "title": {
+        "zh": "泰姬陵建设",
+        "en": "Construction of the Taj Mahal"
+      },
+      "summary": {
+        "zh": "阿格拉的陵园汇集了莫卧儿建筑与工艺。",
+        "en": "The mausoleum complex at Agra brought together Mughal architecture and craftsmanship."
+      },
+      "sourceIds": [
+        "event-taj-mahal"
+      ]
+    },
+    {
+      "id": "east-india-company",
+      "civilizationId": "england",
+      "date": {
+        "start": 1600,
+        "end": 1600,
+        "approximate": false
+      },
+      "title": {
+        "zh": "英国东印度公司获特许",
+        "en": "Charter of the East India Company"
+      },
+      "summary": {
+        "zh": "商业特许为英国在亚洲的贸易活动提供了组织形式。",
+        "en": "A charter organized English trading activity in Asia."
+      },
+      "sourceIds": [
+        "event-east-india-company"
+      ]
+    },
+    {
+      "id": "sekigahara",
+      "civilizationId": "azuchi",
+      "date": {
+        "start": 1600,
+        "end": 1600,
+        "approximate": false
+      },
+      "title": {
+        "zh": "关原之战",
+        "en": "Battle of Sekigahara"
+      },
+      "summary": {
+        "zh": "战役改变了日本诸势力之间的权力平衡。",
+        "en": "The battle changed the balance among political powers in Japan."
+      },
+      "sourceIds": [
+        "event-sekigahara"
+      ]
+    },
+    {
+      "id": "suleymaniye",
+      "civilizationId": "ottoman",
+      "date": {
+        "start": 1550,
+        "end": 1557,
+        "approximate": false
+      },
+      "title": {
+        "zh": "苏莱曼尼耶清真寺",
+        "en": "Building the Süleymaniye Mosque"
+      },
+      "summary": {
+        "zh": "伊斯坦布尔的新建筑体现了建筑师锡南的设计。",
+        "en": "The Istanbul complex exemplifies the architecture of Mimar Sinan."
+      },
+      "sourceIds": [
+        "event-suleymaniye"
+      ]
+    }
+  ]
+}

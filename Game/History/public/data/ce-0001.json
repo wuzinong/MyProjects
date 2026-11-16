@@ -1,0 +1,105 @@
+{
+  "snapshotId": "ce-0001",
+  "events": [
+    {
+      "id": "augustus",
+      "civilizationId": "rome",
+      "date": {
+        "start": -27,
+        "end": -27,
+        "approximate": false
+      },
+      "title": {
+        "zh": "奥古斯都与元首制",
+        "en": "Augustus and the Principate"
+      },
+      "summary": {
+        "zh": "罗马权力结构转向以元首为中心的制度。",
+        "en": "Roman power shifted toward the system of the Principate."
+      },
+      "sourceIds": [
+        "event-augustus"
+      ]
+    },
+    {
+      "id": "ara-pacis",
+      "civilizationId": "rome",
+      "date": {
+        "start": -9,
+        "end": -9,
+        "approximate": false
+      },
+      "title": {
+        "zh": "和平祭坛落成",
+        "en": "Dedication of the Ara Pacis"
+      },
+      "summary": {
+        "zh": "罗马以纪念性建筑表达奥古斯都时代的政治理念。",
+        "en": "A monument in Rome expressed political ideals of the Augustan age."
+      },
+      "sourceIds": [
+        "event-ara-pacis"
+      ]
+    },
+    {
+      "id": "zhang-qian",
+      "civilizationId": "han",
+      "date": {
+        "start": -138,
+        "end": -126,
+        "approximate": false
+      },
+      "title": {
+        "zh": "张骞出使西域",
+        "en": "Zhang Qian travels west"
+      },
+      "summary": {
+        "zh": "使节活动扩大了汉廷对中亚的认识与联系。",
+        "en": "Diplomatic journeys expanded Han knowledge of and contacts with Central Asia."
+      },
+      "sourceIds": [
+        "event-zhang-qian"
+      ]
+    },
+    {
+      "id": "carrhae",
+      "civilizationId": "parthia",
+      "date": {
+        "start": -53,
+        "end": -53,
+        "approximate": false
+      },
+      "title": {
+        "zh": "卡莱战役",
+        "en": "Battle of Carrhae"
+      },
+      "summary": {
+        "zh": "安息与罗马的冲突显示了两大势力之间的竞争。",
+        "en": "The confrontation illustrates rivalry between Parthia and Rome."
+      },
+      "sourceIds": [
+        "event-carrhae"
+      ]
+    },
+    {
+      "id": "teotihuacan-sun",
+      "civilizationId": "teotihuacan",
+      "date": {
+        "start": 200,
+        "end": 200,
+        "approximate": true
+      },
+      "title": {
+        "zh": "太阳金字塔建设",
+        "en": "Building the Pyramid of the Sun"
+      },
+      "summary": {
+        "zh": "大型建筑成为特奥蒂瓦坎城市景观的核心。",
+        "en": "Monumental construction became central to Teotihuacan’s urban landscape."
+      },
+      "sourceIds": [
+        "event-teotihuacan-sun"
+      ]
+    }
+  ]
+}

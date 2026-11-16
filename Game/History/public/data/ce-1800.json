@@ -1,0 +1,105 @@
+{
+  "snapshotId": "ce-1800",
+  "events": [
+    {
+      "id": "first-opium-war",
+      "civilizationId": "qing",
+      "date": {
+        "start": 1839,
+        "end": 1842,
+        "approximate": false
+      },
+      "title": {
+        "zh": "第一次鸦片战争",
+        "en": "The First Opium War"
+      },
+      "summary": {
+        "zh": "中英冲突及其条约后果改变了东亚的国际关系。",
+        "en": "The conflict and its treaty consequences changed international relations in East Asia."
+      },
+      "sourceIds": [
+        "event-first-opium-war"
+      ]
+    },
+    {
+      "id": "french-revolution",
+      "civilizationId": "france",
+      "date": {
+        "start": 1789,
+        "end": 1799,
+        "approximate": false
+      },
+      "title": {
+        "zh": "法国大革命",
+        "en": "The French Revolution"
+      },
+      "summary": {
+        "zh": "革命重塑了法国的王权、社会等级与公民政治。",
+        "en": "Revolution reshaped monarchy, social hierarchy, and civic politics in France."
+      },
+      "sourceIds": [
+        "event-french-revolution"
+      ]
+    },
+    {
+      "id": "industrial-revolution",
+      "civilizationId": "britain",
+      "date": {
+        "start": 1760,
+        "end": 1840,
+        "approximate": true
+      },
+      "title": {
+        "zh": "英国工业革命",
+        "en": "Britain’s Industrial Revolution"
+      },
+      "summary": {
+        "zh": "机械化生产与新的能源使用改变了劳动和城市生活。",
+        "en": "Mechanized production and new energy use changed work and urban life."
+      },
+      "sourceIds": [
+        "event-industrial-revolution"
+      ]
+    },
+    {
+      "id": "us-independence",
+      "civilizationId": "usa",
+      "date": {
+        "start": 1776,
+        "end": 1776,
+        "approximate": false
+      },
+      "title": {
+        "zh": "美国独立宣言",
+        "en": "The United States Declaration of Independence"
+      },
+      "summary": {
+        "zh": "北美十三殖民地宣布脱离英国统治。",
+        "en": "Thirteen North American colonies declared independence from British rule."
+      },
+      "sourceIds": [
+        "event-us-independence"
+      ]
+    },
+    {
+      "id": "tanzimat",
+      "civilizationId": "ottoman",
+      "date": {
+        "start": 1839,
+        "end": 1876,
+        "approximate": false
+      },
+      "title": {
+        "zh": "坦志麦特改革",
+        "en": "The Tanzimat reforms"
+      },
+      "summary": {
+        "zh": "奥斯曼国家通过法律与行政改革回应新的挑战。",
+        "en": "Legal and administrative reforms addressed new challenges to the Ottoman state."
+      },
+      "sourceIds": [
+        "event-tanzimat"
+      ]
+    }
+  ]
+}

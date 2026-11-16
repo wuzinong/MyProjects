@@ -1,0 +1,105 @@
+{
+  "snapshotId": "bce-2500",
+  "events": [
+    {
+      "id": "sumer-city-states",
+      "civilizationId": "sumer",
+      "date": {
+        "start": -2900,
+        "end": -2350,
+        "approximate": true
+      },
+      "title": {
+        "zh": "苏美尔城邦并立",
+        "en": "Sumerian city-states"
+      },
+      "summary": {
+        "zh": "多个城邦围绕土地、水源与区域优势竞争。",
+        "en": "Multiple city-states competed over land, water, and regional influence."
+      },
+      "sourceIds": [
+        "sumer"
+      ]
+    },
+    {
+      "id": "great-pyramid",
+      "civilizationId": "egypt",
+      "date": {
+        "start": -2600,
+        "end": -2500,
+        "approximate": true
+      },
+      "title": {
+        "zh": "吉萨大金字塔建造",
+        "en": "Construction of the Great Pyramid"
+      },
+      "summary": {
+        "zh": "胡夫时期的大型建筑体现了古王国组织资源的能力。",
+        "en": "Construction under Khufu demonstrates the Old Kingdom’s ability to organize resources."
+      },
+      "sourceIds": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "mature-harappan",
+      "civilizationId": "indus",
+      "date": {
+        "start": -2600,
+        "end": -1900,
+        "approximate": true
+      },
+      "title": {
+        "zh": "成熟哈拉帕城市体系",
+        "en": "Mature Harappan urbanism"
+      },
+      "summary": {
+        "zh": "规划街道、排水设施和贸易网络成为这一阶段的重要特征。",
+        "en": "Planned streets, drainage, and trading networks characterize this phase."
+      },
+      "sourceIds": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "liangzhu-water",
+      "civilizationId": "liangzhu",
+      "date": {
+        "start": -3300,
+        "end": -2300,
+        "approximate": true
+      },
+      "title": {
+        "zh": "良渚的水利与城市",
+        "en": "Liangzhu waterworks and settlement"
+      },
+      "summary": {
+        "zh": "古城及水利遗址为认识长江下游早期社会提供证据。",
+        "en": "The city and water-management remains document early society in the lower Yangtze."
+      },
+      "sourceIds": [
+        "liangzhu"
+      ]
+    },
+    {
+      "id": "djoser-pyramid",
+      "civilizationId": "egypt",
+      "date": {
+        "start": -2667,
+        "end": -2648,
+        "approximate": true
+      },
+      "title": {
+        "zh": "左塞尔阶梯金字塔",
+        "en": "Djoser’s Step Pyramid"
+      },
+      "summary": {
+        "zh": "萨卡拉的建筑群展示了早期大型石构建筑实践。",
+        "en": "The Saqqara complex demonstrates early monumental building in stone."
+      },
+      "sourceIds": [
+        "event-djoser-pyramid"
+      ]
+    }
+  ]
+}

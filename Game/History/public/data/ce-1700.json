@@ -1,0 +1,105 @@
+{
+  "snapshotId": "ce-1700",
+  "events": [
+    {
+      "id": "kangxi-dictionary",
+      "civilizationId": "qing",
+      "date": {
+        "start": 1716,
+        "end": 1716,
+        "approximate": false
+      },
+      "title": {
+        "zh": "康熙字典刊行",
+        "en": "Publication of the Kangxi Dictionary"
+      },
+      "summary": {
+        "zh": "大型字书整理了汉字形音义的传统知识。",
+        "en": "A major dictionary organized traditional knowledge of Chinese characters."
+      },
+      "sourceIds": [
+        "event-kangxi-dictionary"
+      ]
+    },
+    {
+      "id": "aurangzeb-death",
+      "civilizationId": "mughal",
+      "date": {
+        "start": 1707,
+        "end": 1707,
+        "approximate": false
+      },
+      "title": {
+        "zh": "奥朗则布去世",
+        "en": "Death of Aurangzeb"
+      },
+      "summary": {
+        "zh": "继承与区域权力的竞争标志着帝国新的变化。",
+        "en": "Succession and regional rivalries marked a changing imperial order."
+      },
+      "sourceIds": [
+        "event-aurangzeb-death"
+      ]
+    },
+    {
+      "id": "genroku",
+      "civilizationId": "edo",
+      "date": {
+        "start": 1688,
+        "end": 1704,
+        "approximate": false
+      },
+      "title": {
+        "zh": "元禄文化",
+        "en": "Genroku urban culture"
+      },
+      "summary": {
+        "zh": "城市生活支持了文学、戏剧与视觉艺术的发展。",
+        "en": "Urban life supported developments in literature, theater, and visual arts."
+      },
+      "sourceIds": [
+        "event-genroku"
+      ]
+    },
+    {
+      "id": "acts-union",
+      "civilizationId": "england",
+      "date": {
+        "start": 1707,
+        "end": 1707,
+        "approximate": false
+      },
+      "title": {
+        "zh": "英格兰与苏格兰议会合并",
+        "en": "Union of the English and Scottish parliaments"
+      },
+      "summary": {
+        "zh": "联合形成大不列颠王国，并重组议会制度。",
+        "en": "The union formed the Kingdom of Great Britain and reorganized parliamentary institutions."
+      },
+      "sourceIds": [
+        "event-acts-union"
+      ]
+    },
+    {
+      "id": "versailles-court",
+      "civilizationId": "france",
+      "date": {
+        "start": 1682,
+        "end": 1682,
+        "approximate": false
+      },
+      "title": {
+        "zh": "法国宫廷迁至凡尔赛",
+        "en": "The French court moves to Versailles"
+      },
+      "summary": {
+        "zh": "王室宫廷与政治活动集中于凡尔赛。",
+        "en": "Royal court life and political activity became concentrated at Versailles."
+      },
+      "sourceIds": [
+        "event-versailles-court"
+      ]
+    }
+  ]
+}

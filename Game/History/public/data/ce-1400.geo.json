@@ -1,0 +1,247 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "ming",
+        "snapshotId": "ce-1400",
+        "sourceIds": [
+          "civilization-ming"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              102,
+              40
+            ],
+            [
+              99,
+              31
+            ],
+            [
+              104,
+              24
+            ],
+            [
+              115,
+              23
+            ],
+            [
+              123,
+              31
+            ],
+            [
+              118,
+              41
+            ],
+            [
+              102,
+              40
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "ottoman",
+        "snapshotId": "ce-1400",
+        "sourceIds": [
+          "civilization-ottoman"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24,
+              42
+            ],
+            [
+              24,
+              39
+            ],
+            [
+              28,
+              36
+            ],
+            [
+              38,
+              35
+            ],
+            [
+              42,
+              38
+            ],
+            [
+              34,
+              42
+            ],
+            [
+              24,
+              42
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "mali",
+        "snapshotId": "ce-1400",
+        "sourceIds": [
+          "civilization-mali"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -12,
+              17
+            ],
+            [
+              -12,
+              11
+            ],
+            [
+              -5,
+              10
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              -3,
+              18
+            ],
+            [
+              -12,
+              17
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "mexica",
+        "snapshotId": "ce-1400",
+        "sourceIds": [
+          "civilization-mexica"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -102,
+              22
+            ],
+            [
+              -102,
+              19
+            ],
+            [
+              -99,
+              16
+            ],
+            [
+              -95,
+              18
+            ],
+            [
+              -97,
+              22
+            ],
+            [
+              -102,
+              22
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "maori",
+        "snapshotId": "ce-1400",
+        "sourceIds": [
+          "civilization-maori"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              172,
+              -34
+            ],
+            [
+              172,
+              -39
+            ],
+            [
+              166,
+              -45
+            ],
+            [
+              169,
+              -47
+            ],
+            [
+              177,
+              -43
+            ],
+            [
+              179,
+              -38
+            ],
+            [
+              172,
+              -34
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

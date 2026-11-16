@@ -1,0 +1,185 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "sumer",
+        "snapshotId": "bce-2000",
+        "sourceIds": [
+          "sumer"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              42,
+              34
+            ],
+            [
+              45,
+              30
+            ],
+            [
+              48,
+              29.5
+            ],
+            [
+              48.5,
+              31
+            ],
+            [
+              45,
+              34.5
+            ],
+            [
+              42,
+              34
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "egypt",
+        "snapshotId": "bce-2000",
+        "sourceIds": [
+          "ancient"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29,
+              31.5
+            ],
+            [
+              30,
+              25
+            ],
+            [
+              32,
+              22
+            ],
+            [
+              34,
+              25
+            ],
+            [
+              33,
+              31.5
+            ],
+            [
+              29,
+              31.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "indus",
+        "snapshotId": "bce-2000",
+        "sourceIds": [
+          "ancient"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              66,
+              30
+            ],
+            [
+              68,
+              23
+            ],
+            [
+              73,
+              24
+            ],
+            [
+              76,
+              30
+            ],
+            [
+              71,
+              33
+            ],
+            [
+              66,
+              30
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "minoan",
+        "snapshotId": "bce-2000",
+        "sourceIds": [
+          "civilization-minoan"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              23,
+              35.8
+            ],
+            [
+              23,
+              34.7
+            ],
+            [
+              26.5,
+              34.7
+            ],
+            [
+              26.5,
+              35.8
+            ],
+            [
+              23,
+              35.8
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

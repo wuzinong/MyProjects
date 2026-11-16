@@ -1,0 +1,105 @@
+{
+  "snapshotId": "ce-2020",
+  "events": [
+    {
+      "id": "change-five",
+      "civilizationId": "prc",
+      "date": {
+        "start": 2020,
+        "end": 2020,
+        "approximate": false
+      },
+      "title": {
+        "zh": "嫦娥五号月球采样返回",
+        "en": "Chang’e 5 returns lunar samples"
+      },
+      "summary": {
+        "zh": "任务把月球样品送回地球以供科学研究。",
+        "en": "The mission returned lunar material to Earth for scientific study."
+      },
+      "sourceIds": [
+        "event-change-five"
+      ]
+    },
+    {
+      "id": "india-mars",
+      "civilizationId": "india",
+      "date": {
+        "start": 2014,
+        "end": 2014,
+        "approximate": false
+      },
+      "title": {
+        "zh": "印度火星探测器入轨",
+        "en": "India’s Mars orbiter reaches its destination"
+      },
+      "summary": {
+        "zh": "火星轨道任务拓展了印度的行星探测能力。",
+        "en": "The orbital mission expanded India’s planetary exploration capabilities."
+      },
+      "sourceIds": [
+        "event-india-mars"
+      ]
+    },
+    {
+      "id": "crew-dragon",
+      "civilizationId": "usa",
+      "date": {
+        "start": 2020,
+        "end": 2020,
+        "approximate": false
+      },
+      "title": {
+        "zh": "载人龙飞船首次载人飞行",
+        "en": "Crew Dragon’s first crewed flight"
+      },
+      "summary": {
+        "zh": "商业载人飞船运送宇航员前往国际空间站。",
+        "en": "A commercial crew vehicle transported astronauts to the International Space Station."
+      },
+      "sourceIds": [
+        "event-crew-dragon"
+      ]
+    },
+    {
+      "id": "brexit",
+      "civilizationId": "eu",
+      "date": {
+        "start": 2020,
+        "end": 2020,
+        "approximate": false
+      },
+      "title": {
+        "zh": "英国退出欧洲联盟",
+        "en": "The United Kingdom leaves the EU"
+      },
+      "summary": {
+        "zh": "英国的退出改变了欧盟的成员构成与双方关系。",
+        "en": "The withdrawal changed EU membership and the relationship between the two sides."
+      },
+      "sourceIds": [
+        "event-brexit"
+      ]
+    },
+    {
+      "id": "uluru-climb",
+      "civilizationId": "australia",
+      "date": {
+        "start": 2019,
+        "end": 2019,
+        "approximate": false
+      },
+      "title": {
+        "zh": "乌鲁鲁停止攀登",
+        "en": "Closure of the Uluru climb"
+      },
+      "summary": {
+        "zh": "关闭攀登路线尊重了阿南古传统所有者长期表达的意愿。",
+        "en": "Closure respected the long-expressed wishes of Anangu traditional owners."
+      },
+      "sourceIds": [
+        "event-uluru-climb"
+      ]
+    }
+  ]
+}

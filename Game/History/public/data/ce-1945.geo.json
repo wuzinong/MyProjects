@@ -1,0 +1,275 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "roc",
+        "snapshotId": "ce-1945",
+        "sourceIds": [
+          "civilization-roc"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              103,
+              41
+            ],
+            [
+              102,
+              26
+            ],
+            [
+              113,
+              22
+            ],
+            [
+              121,
+              28
+            ],
+            [
+              124,
+              35
+            ],
+            [
+              119,
+              42
+            ],
+            [
+              103,
+              41
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "usa",
+        "snapshotId": "ce-1945",
+        "sourceIds": [
+          "civilization-usa"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -123,
+              48
+            ],
+            [
+              -123,
+              42
+            ],
+            [
+              -116,
+              33
+            ],
+            [
+              -97,
+              28
+            ],
+            [
+              -78,
+              34
+            ],
+            [
+              -71,
+              44
+            ],
+            [
+              -83,
+              45
+            ],
+            [
+              -99,
+              48
+            ],
+            [
+              -112,
+              49
+            ],
+            [
+              -123,
+              48
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "ussr",
+        "snapshotId": "ce-1945",
+        "sourceIds": [
+          "civilization-ussr"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28,
+              59
+            ],
+            [
+              34,
+              47
+            ],
+            [
+              51,
+              43
+            ],
+            [
+              70,
+              49
+            ],
+            [
+              71,
+              59
+            ],
+            [
+              49,
+              64
+            ],
+            [
+              28,
+              59
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "raj",
+        "snapshotId": "ce-1945",
+        "sourceIds": [
+          "civilization-raj"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              69,
+              32
+            ],
+            [
+              69,
+              25
+            ],
+            [
+              73,
+              17
+            ],
+            [
+              78,
+              8
+            ],
+            [
+              83,
+              18
+            ],
+            [
+              92,
+              23
+            ],
+            [
+              88,
+              28
+            ],
+            [
+              78,
+              34
+            ],
+            [
+              69,
+              32
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "france",
+        "snapshotId": "ce-1945",
+        "sourceIds": [
+          "civilization-france"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5,
+              49
+            ],
+            [
+              -2,
+              45
+            ],
+            [
+              2,
+              42
+            ],
+            [
+              7,
+              44
+            ],
+            [
+              8,
+              49
+            ],
+            [
+              2,
+              51
+            ],
+            [
+              -5,
+              49
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

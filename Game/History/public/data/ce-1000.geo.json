@@ -1,0 +1,151 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "song",
+        "snapshotId": "ce-1000",
+        "sourceIds": [
+          "civilization-song"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              104,
+              35
+            ],
+            [
+              101,
+              30
+            ],
+            [
+              105,
+              25
+            ],
+            [
+              114,
+              23
+            ],
+            [
+              122,
+              29
+            ],
+            [
+              119,
+              36
+            ],
+            [
+              104,
+              35
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "byzantine",
+        "snapshotId": "ce-1000",
+        "sourceIds": [
+          "civilization-byzantine"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              22,
+              42
+            ],
+            [
+              22,
+              38
+            ],
+            [
+              26,
+              35
+            ],
+            [
+              34,
+              35
+            ],
+            [
+              37,
+              39
+            ],
+            [
+              30,
+              43
+            ],
+            [
+              22,
+              42
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "civilizationId": "chola",
+        "snapshotId": "ce-1000",
+        "sourceIds": [
+          "civilization-chola"
+        ],
+        "approximate": true,
+        "note": {
+          "zh": "依据文献所述核心活动地区绘制的概略色块，不表达精确疆界、完整影响范围或主权。",
+          "en": "A schematic area around documented core regions, not an exact border, a complete sphere of influence, or a sovereignty claim."
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76,
+              15
+            ],
+            [
+              76,
+              11
+            ],
+            [
+              78,
+              8
+            ],
+            [
+              81,
+              10
+            ],
+            [
+              81,
+              15
+            ],
+            [
+              76,
+              15
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

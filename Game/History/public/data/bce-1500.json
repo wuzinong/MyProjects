@@ -1,0 +1,105 @@
+{
+  "snapshotId": "bce-1500",
+  "events": [
+    {
+      "id": "new-kingdom",
+      "civilizationId": "egypt",
+      "date": {
+        "start": -1550,
+        "end": -1550,
+        "approximate": true
+      },
+      "title": {
+        "zh": "埃及新王国开始",
+        "en": "Beginning of Egypt’s New Kingdom"
+      },
+      "summary": {
+        "zh": "第十八王朝的兴起开启了新的扩张阶段。",
+        "en": "The rise of the Eighteenth Dynasty opened a new period of expansion."
+      },
+      "sourceIds": [
+        "event-new-kingdom"
+      ]
+    },
+    {
+      "id": "shang-rise",
+      "civilizationId": "shang",
+      "date": {
+        "start": -1600,
+        "end": -1600,
+        "approximate": true
+      },
+      "title": {
+        "zh": "商代政治中心形成",
+        "en": "Rise of Shang political centers"
+      },
+      "summary": {
+        "zh": "城市、青铜礼器与王权成为这一时期的重要考古线索。",
+        "en": "Cities, ritual bronzes, and kingship are central archaeological evidence for this period."
+      },
+      "sourceIds": [
+        "event-shang-rise"
+      ]
+    },
+    {
+      "id": "oracle-bones",
+      "civilizationId": "shang",
+      "date": {
+        "start": -1250,
+        "end": -1046,
+        "approximate": true
+      },
+      "title": {
+        "zh": "甲骨文字的记录",
+        "en": "Oracle-bone records"
+      },
+      "summary": {
+        "zh": "安阳等地的卜辞保存了商代王室活动的文字记录。",
+        "en": "Divination inscriptions preserve records of Shang royal activities."
+      },
+      "sourceIds": [
+        "event-oracle-bones"
+      ]
+    },
+    {
+      "id": "hittite-kingdom",
+      "civilizationId": "hittite",
+      "date": {
+        "start": -1650,
+        "end": -1650,
+        "approximate": true
+      },
+      "title": {
+        "zh": "赫梯王国兴起",
+        "en": "Rise of the Hittite kingdom"
+      },
+      "summary": {
+        "zh": "安纳托利亚高原形成以哈图沙为中心的政治力量。",
+        "en": "A political power centered on Hattusa developed in Anatolia."
+      },
+      "sourceIds": [
+        "event-hittite-kingdom"
+      ]
+    },
+    {
+      "id": "san-lorenzo",
+      "civilizationId": "olmec",
+      "date": {
+        "start": -1400,
+        "end": -900,
+        "approximate": true
+      },
+      "title": {
+        "zh": "圣洛伦索的发展",
+        "en": "Development of San Lorenzo"
+      },
+      "summary": {
+        "zh": "墨西哥湾沿岸出现重要的奥尔梅克中心。",
+        "en": "An important Olmec center developed near the Gulf of Mexico."
+      },
+      "sourceIds": [
+        "event-san-lorenzo"
+      ]
+    }
+  ]
+}

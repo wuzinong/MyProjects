@@ -1,0 +1,107 @@
+{
+  "snapshotId": "bce-3500",
+  "events": [
+    {
+      "id": "uruk-urban",
+      "civilizationId": "sumer",
+      "date": {
+        "start": -4000,
+        "end": -3100,
+        "approximate": true
+      },
+      "title": {
+        "zh": "乌鲁克时期的城市发展",
+        "en": "Urban growth in the Uruk period"
+      },
+      "summary": {
+        "zh": "大型聚落、生产分工和区域交换逐渐形成。",
+        "en": "Large settlements, specialized production, and regional exchange developed."
+      },
+      "sourceIds": [
+        "sumer",
+        "event-sumer-temples"
+      ]
+    },
+    {
+      "id": "early-writing",
+      "civilizationId": "sumer",
+      "date": {
+        "start": -3350,
+        "end": -3000,
+        "approximate": true
+      },
+      "title": {
+        "zh": "早期书写的出现",
+        "en": "Early writing emerges"
+      },
+      "summary": {
+        "zh": "记录物资的符号逐步发展成书写体系。",
+        "en": "Signs recording goods gradually developed into writing systems."
+      },
+      "sourceIds": [
+        "ancient",
+        "early-writing-reference"
+      ]
+    },
+    {
+      "id": "egypt-unification",
+      "civilizationId": "egypt",
+      "date": {
+        "start": -3100,
+        "end": -3100,
+        "approximate": true
+      },
+      "title": {
+        "zh": "埃及早期王朝形成",
+        "en": "Egyptian dynastic unification"
+      },
+      "summary": {
+        "zh": "第一王朝的形成通常被置于这一时期，具体过程仍有研究讨论。",
+        "en": "The emergence of the First Dynasty is conventionally placed around this time; its precise process remains debated."
+      },
+      "sourceIds": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "naqada-two",
+      "civilizationId": "egypt",
+      "date": {
+        "start": -3500,
+        "end": -3200,
+        "approximate": true
+      },
+      "title": {
+        "zh": "涅伽达二期文化",
+        "en": "Naqada II culture"
+      },
+      "summary": {
+        "zh": "墓葬与手工艺显示尼罗河流域区域交流的增长。",
+        "en": "Burials and crafts indicate growing regional exchange in the Nile valley."
+      },
+      "sourceIds": [
+        "event-naqada-two"
+      ]
+    },
+    {
+      "id": "mehrgarh-crafts",
+      "civilizationId": "indus",
+      "date": {
+        "start": -5000,
+        "end": -3500,
+        "approximate": true
+      },
+      "title": {
+        "zh": "梅尔加赫的农业与手工艺",
+        "en": "Farming and crafts at Mehrgarh"
+      },
+      "summary": {
+        "zh": "聚落遗存记录了印度河地区早期农业与生产活动。",
+        "en": "Settlement remains document early farming and production in the Indus region."
+      },
+      "sourceIds": [
+        "event-mehrgarh-crafts"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "snapshotId": "bce-0300",
+  "events": [
+    {
+      "id": "alexandria-founded",
+      "civilizationId": "hellenistic",
+      "date": {
+        "start": -331,
+        "end": -331,
+        "approximate": false
+      },
+      "title": {
+        "zh": "亚历山大里亚建城",
+        "en": "Foundation of Alexandria"
+      },
+      "summary": {
+        "zh": "新城市连接了埃及与更广阔的地中海网络。",
+        "en": "The new city connected Egypt with wider Mediterranean networks."
+      },
+      "sourceIds": [
+        "event-alexandria-founded"
+      ]
+    },
+    {
+      "id": "alexandria-library",
+      "civilizationId": "hellenistic",
+      "date": {
+        "start": -300,
+        "end": -250,
+        "approximate": true
+      },
+      "title": {
+        "zh": "亚历山大里亚的学术中心",
+        "en": "Alexandria’s scholarly institutions"
+      },
+      "summary": {
+        "zh": "王室支持的收藏与研究活动吸引学者聚集。",
+        "en": "Royal support for collections and study attracted scholars."
+      },
+      "sourceIds": [
+        "event-alexandria-library"
+      ]
+    },
+    {
+      "id": "maurya-founded",
+      "civilizationId": "maurya",
+      "date": {
+        "start": -322,
+        "end": -322,
+        "approximate": true
+      },
+      "title": {
+        "zh": "孔雀王朝建立",
+        "en": "Foundation of the Maurya dynasty"
+      },
+      "summary": {
+        "zh": "旃陀罗笈多建立了以北印度为核心的政权。",
+        "en": "Chandragupta established a power centered in northern India."
+      },
+      "sourceIds": [
+        "event-maurya-founded"
+      ]
+    },
+    {
+      "id": "ashoka-edicts",
+      "civilizationId": "maurya",
+      "date": {
+        "start": -260,
+        "end": -232,
+        "approximate": true
+      },
+      "title": {
+        "zh": "阿育王铭文",
+        "en": "Ashoka’s edicts"
+      },
+      "summary": {
+        "zh": "石柱与岩石上的铭文向不同地区传达王室政策。",
+        "en": "Inscriptions on pillars and rocks communicated royal policies across regions."
+      },
+      "sourceIds": [
+        "event-ashoka-edicts"
+      ]
+    },
+    {
+      "id": "zhou-end",
+      "civilizationId": "zhou",
+      "date": {
+        "start": -256,
+        "end": -256,
+        "approximate": false
+      },
+      "title": {
+        "zh": "周王室结束",
+        "en": "End of the Zhou royal house"
+      },
+      "summary": {
+        "zh": "秦的扩张终结了周王室残存的政治地位。",
+        "en": "Qin expansion ended the remaining political role of the Zhou royal house."
+      },
+      "sourceIds": [
+        "event-zhou-end"
+      ]
+    }
+  ]
+}

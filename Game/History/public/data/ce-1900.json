@@ -1,0 +1,105 @@
+{
+  "snapshotId": "ce-1900",
+  "events": [
+    {
+      "id": "xinhai",
+      "civilizationId": "qing",
+      "date": {
+        "start": 1911,
+        "end": 1912,
+        "approximate": false
+      },
+      "title": {
+        "zh": "辛亥革命",
+        "en": "The Xinhai Revolution"
+      },
+      "summary": {
+        "zh": "革命终结了清朝，并促成共和政体建立。",
+        "en": "The revolution ended the Qing dynasty and led to a republican government."
+      },
+      "sourceIds": [
+        "event-xinhai"
+      ]
+    },
+    {
+      "id": "meiji-constitution",
+      "civilizationId": "japan",
+      "date": {
+        "start": 1889,
+        "end": 1889,
+        "approximate": false
+      },
+      "title": {
+        "zh": "明治宪法颁布",
+        "en": "Promulgation of the Meiji Constitution"
+      },
+      "summary": {
+        "zh": "新的宪法框架确立了近代日本的政治制度。",
+        "en": "A constitutional framework defined institutions of the modern Japanese state."
+      },
+      "sourceIds": [
+        "event-meiji-constitution"
+      ]
+    },
+    {
+      "id": "wright-flight",
+      "civilizationId": "usa",
+      "date": {
+        "start": 1903,
+        "end": 1903,
+        "approximate": false
+      },
+      "title": {
+        "zh": "莱特兄弟的动力飞行",
+        "en": "The Wright brothers’ powered flight"
+      },
+      "summary": {
+        "zh": "受控动力飞行成为航空史的重要节点。",
+        "en": "Controlled powered flight marked an important milestone in aviation."
+      },
+      "sourceIds": [
+        "event-wright-flight"
+      ]
+    },
+    {
+      "id": "indian-congress",
+      "civilizationId": "raj",
+      "date": {
+        "start": 1885,
+        "end": 1885,
+        "approximate": false
+      },
+      "title": {
+        "zh": "印度国民大会党成立",
+        "en": "Foundation of the Indian National Congress"
+      },
+      "summary": {
+        "zh": "新的政治组织成为印度民族运动的重要参与者。",
+        "en": "The organization became an important participant in India’s national movement."
+      },
+      "sourceIds": [
+        "event-indian-congress"
+      ]
+    },
+    {
+      "id": "mexican-revolution",
+      "civilizationId": "mexico",
+      "date": {
+        "start": 1910,
+        "end": 1920,
+        "approximate": false
+      },
+      "title": {
+        "zh": "墨西哥革命",
+        "en": "The Mexican Revolution"
+      },
+      "summary": {
+        "zh": "政治与土地问题推动了长期的社会变革。",
+        "en": "Political and land questions drove a prolonged period of social change."
+      },
+      "sourceIds": [
+        "event-mexican-revolution"
+      ]
+    }
+  ]
+}

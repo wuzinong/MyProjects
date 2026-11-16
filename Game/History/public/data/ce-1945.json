@@ -1,0 +1,106 @@
+{
+  "snapshotId": "ce-1945",
+  "events": [
+    {
+      "id": "china-war-1937",
+      "civilizationId": "roc",
+      "date": {
+        "start": 1937,
+        "end": 1945,
+        "approximate": false
+      },
+      "title": {
+        "zh": "全面抗战时期",
+        "en": "The full-scale Sino-Japanese War"
+      },
+      "summary": {
+        "zh": "战争深刻改变了中国社会及其国际处境。",
+        "en": "War profoundly changed Chinese society and its international position."
+      },
+      "sourceIds": [
+        "event-china-war-1937"
+      ]
+    },
+    {
+      "id": "un-founded",
+      "civilizationId": "usa",
+      "date": {
+        "start": 1945,
+        "end": 1945,
+        "approximate": false
+      },
+      "title": {
+        "zh": "联合国在旧金山筹建",
+        "en": "The United Nations conference in San Francisco"
+      },
+      "summary": {
+        "zh": "多国代表制定并签署宪章，联合国于同年正式成立。",
+        "en": "Representatives drafted and signed the Charter; the UN formally came into existence later that year."
+      },
+      "sourceIds": [
+        "un-official",
+        "event-un-founded"
+      ]
+    },
+    {
+      "id": "sputnik",
+      "civilizationId": "ussr",
+      "date": {
+        "start": 1957,
+        "end": 1957,
+        "approximate": false
+      },
+      "title": {
+        "zh": "人造卫星进入轨道",
+        "en": "Sputnik reaches orbit"
+      },
+      "summary": {
+        "zh": "第一颗人造地球卫星开启了太空时代的新阶段。",
+        "en": "The first artificial Earth satellite opened a new phase of the space age."
+      },
+      "sourceIds": [
+        "event-sputnik"
+      ]
+    },
+    {
+      "id": "india-independence",
+      "civilizationId": "raj",
+      "date": {
+        "start": 1947,
+        "end": 1947,
+        "approximate": false
+      },
+      "title": {
+        "zh": "英属印度结束与分治",
+        "en": "Independence and partition of British India"
+      },
+      "summary": {
+        "zh": "独立与分治同时带来国家重组及大规模人口迁移。",
+        "en": "Independence and partition brought state reorganization and large population movements."
+      },
+      "sourceIds": [
+        "event-india-independence"
+      ]
+    },
+    {
+      "id": "paris-liberation",
+      "civilizationId": "france",
+      "date": {
+        "start": 1944,
+        "end": 1944,
+        "approximate": false
+      },
+      "title": {
+        "zh": "巴黎解放",
+        "en": "Liberation of Paris"
+      },
+      "summary": {
+        "zh": "城市在盟军推进与抵抗运动中摆脱占领。",
+        "en": "The city emerged from occupation amid Allied advances and resistance activity."
+      },
+      "sourceIds": [
+        "event-paris-liberation"
+      ]
+    }
+  ]
+}

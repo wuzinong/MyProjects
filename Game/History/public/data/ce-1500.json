@@ -1,0 +1,105 @@
+{
+  "snapshotId": "ce-1500",
+  "events": [
+    {
+      "id": "forbidden-city",
+      "civilizationId": "ming",
+      "date": {
+        "start": 1406,
+        "end": 1420,
+        "approximate": false
+      },
+      "title": {
+        "zh": "紫禁城营建",
+        "en": "Building the Forbidden City"
+      },
+      "summary": {
+        "zh": "北京宫城的建设体现了明代都城制度。",
+        "en": "The palace complex embodied the institutions of the Ming capital."
+      },
+      "sourceIds": [
+        "event-forbidden-city"
+      ]
+    },
+    {
+      "id": "vasco-india",
+      "civilizationId": "portugal",
+      "date": {
+        "start": 1498,
+        "end": 1498,
+        "approximate": false
+      },
+      "title": {
+        "zh": "达伽马抵达印度",
+        "en": "Vasco da Gama reaches India"
+      },
+      "summary": {
+        "zh": "绕行非洲的航路改变了欧亚海上联系。",
+        "en": "The route around Africa changed maritime connections between Europe and Asia."
+      },
+      "sourceIds": [
+        "event-vasco-india"
+      ]
+    },
+    {
+      "id": "pachacuti",
+      "civilizationId": "inca",
+      "date": {
+        "start": 1438,
+        "end": 1471,
+        "approximate": true
+      },
+      "title": {
+        "zh": "帕查库蒂时期的印加扩张",
+        "en": "Inca expansion under Pachacuti"
+      },
+      "summary": {
+        "zh": "以库斯科为中心的政治组织发展为安第斯大帝国。",
+        "en": "A polity centered on Cusco developed into a major Andean empire."
+      },
+      "sourceIds": [
+        "event-pachacuti"
+      ]
+    },
+    {
+      "id": "tenochtitlan-fall",
+      "civilizationId": "mexica",
+      "date": {
+        "start": 1521,
+        "end": 1521,
+        "approximate": false
+      },
+      "title": {
+        "zh": "特诺奇蒂特兰陷落",
+        "en": "The fall of Tenochtitlan"
+      },
+      "summary": {
+        "zh": "西班牙人与原住民盟友的征服终结了墨西加统治核心。",
+        "en": "Conquest by Spaniards and Indigenous allies ended the center of Mexica rule."
+      },
+      "sourceIds": [
+        "event-tenochtitlan-fall"
+      ]
+    },
+    {
+      "id": "ottoman-egypt",
+      "civilizationId": "ottoman",
+      "date": {
+        "start": 1517,
+        "end": 1517,
+        "approximate": false
+      },
+      "title": {
+        "zh": "埃及进入奥斯曼统治",
+        "en": "Egypt under Ottoman rule"
+      },
+      "summary": {
+        "zh": "马穆鲁克政权被击败后，埃及成为奥斯曼体系的一部分。",
+        "en": "Egypt entered the Ottoman system after the defeat of the Mamluk sultanate."
+      },
+      "sourceIds": [
+        "event-ottoman-egypt"
+      ]
+    }
+  ]
+}
